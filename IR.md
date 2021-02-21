@@ -5,7 +5,7 @@ MLIR - https://www.tensorflow.org/mlir
 
 Cranelift
 - stated with with EBBs but switched to BBs: https://github.com/bytecodealliance/cranelift/issues/796
-- 
+- https://github.com/bytecodealliance/wasmtime/blob/main/cranelift/docs/compare-llvm.md
 
 Value State Dependence Graph - https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-705.pdf (2007)
 
