@@ -4,8 +4,9 @@ https://github.com/AnyDSL/thorin - The Higher-Order Intermediate Representation 
 MLIR - https://www.tensorflow.org/mlir
 
 Cranelift
-- stated with with EBBs but switched to BBs: https://github.com/bytecodealliance/cranelift/issues/796
 - https://github.com/bytecodealliance/wasmtime/blob/main/cranelift/docs/compare-llvm.md
+- started with with EBBs but switched to BBs: https://github.com/bytecodealliance/cranelift/issues/796
+- started with a single IR with machine-specific legalization but switched to a machine-specific IR called Vcode: https://hacks.mozilla.org/2020/10/a-new-backend-for-cranelift-part-1-instruction-selection/
 
 Value State Dependence Graph - https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-705.pdf (2007)
 
