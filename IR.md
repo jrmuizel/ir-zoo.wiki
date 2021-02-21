@@ -1,0 +1,25 @@
+                                                                                                                1,1           All
+https://github.com/AnyDSL/thorin - The Higher-Order Intermediate Representation - sort of sea of nodes like
+
+MLIR - https://www.tensorflow.org/mlir
+
+
+GPU
+
+NIR
+https://cgit.freedesktop.org/mesa/mesa/tree/src/compiler/nir/README
+
+
+Mesa IR
+
+ https://blogs.igalia.com/apinheiro/2016/06/introducing-mesa-intermediate-representations-on-intel-drivers-with-a-practical-example/
+
+ Summary:
+ https://lists.freedesktop.org/archives/mesa-dev/2014-August/065888.html
+
+
+https://archive.fosdem.org/2014/schedule/event/intel_glsl/
+
+SPIRV-cross just used SPIRV as the IR
+it did multiple passes to determine multiple uses of a variable
+and forwarded expressions that did not get used twice
