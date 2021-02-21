@@ -2,9 +2,11 @@
 https://github.com/AnyDSL/thorin - The Higher-Order Intermediate Representation - sort of sea of nodes like
 
 MLIR - https://www.tensorflow.org/mlir
+- block parameters instead of phis
 
 Cranelift
 - https://github.com/bytecodealliance/wasmtime/blob/main/cranelift/docs/compare-llvm.md
+- block parameters instead of phis
 - started with with EBBs but switched to BBs: https://github.com/bytecodealliance/cranelift/issues/796
 - started with a single IR with machine-specific legalization but switched to a machine-specific IR called Vcode: https://hacks.mozilla.org/2020/10/a-new-backend-for-cranelift-part-1-instruction-selection/
 
