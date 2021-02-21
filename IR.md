@@ -1,4 +1,4 @@
-                                                                                                                1,1           All
+
 https://github.com/AnyDSL/thorin - The Higher-Order Intermediate Representation - sort of sea of nodes like
 
 MLIR - https://www.tensorflow.org/mlir
