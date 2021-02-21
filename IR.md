@@ -3,8 +3,13 @@ https://github.com/AnyDSL/thorin - The Higher-Order Intermediate Representation 
 
 MLIR - https://www.tensorflow.org/mlir
 
+Cranelift
+- stated with with EBBs but switched to BBs: https://github.com/bytecodealliance/cranelift/issues/796
+- 
 
-GPU
+Value State Dependence Graph - https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-705.pdf (2007)
+
+## GPU
 
 NIR
 https://cgit.freedesktop.org/mesa/mesa/tree/src/compiler/nir/README
