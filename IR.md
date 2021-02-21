@@ -12,6 +12,27 @@ Cranelift
 
 Value State Dependence Graph - https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-705.pdf (2007)
 
+## JS
+
+B3
+- https://webkit.org/docs/b3/intermediate-representation.html
+
+V8 - TurboFan
+- Uses a graph IR
+- https://docs.google.com/presentation/d/1Z9iIHojKDrXvZ27gRX51UxHD-bKf1QcPzSijntpMJBM
+
+  We like:
+  - Uniform data, control.
+  - No need to worry about placing nodes, splitting basic blocks etc.
+
+  We dislike:
+  - IR inspection, generated code reading is harder.
+  - Graphs are bigger.
+  - Graph visitation is often expensive.
+  - Hard to write control-flow sensitive analyses.
+  - Hard to change control flow if effect flow is involved.
+
+
 ## GPU
 
 NIR
@@ -35,3 +56,4 @@ and forwarded expressions that did not get used twice
 # Links
 - https://compilerteaching.org/paris2017/Paris1a.pdf
 - Intermediate representations in imperative compilers: A survey  - https://dl.acm.org/doi/abs/10.1145/2480741.2480743 (http://kameken.clique.jp/Lectures/Lectures2013/Compiler2013/a26-stanier.pdf)
+  Looks at javac, Java HotSpot server VM, Jikes RVM, GCC, lcc (simple compiler), [tcc](https://web.stanford.edu/~engler/tickc.pdf), LLVM, Mono, Open64.
