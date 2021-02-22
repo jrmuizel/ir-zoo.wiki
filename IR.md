@@ -59,3 +59,4 @@ and forwarded expressions that did not get used twice
   Looks at javac, Java HotSpot server VM, Jikes RVM, GCC, lcc (simple compiler), [tcc](https://web.stanford.edu/~engler/tickc.pdf), LLVM, Mono, Open64.
 - https://compilerteaching.org/paris2017/Paris1a.pdf
 - [RVSDG: An Intermediate Representation for Optimizing Compilers](https://arxiv.org/pdf/1912.05036.pdf) (2019)
+  https://github.com/phate/jlm
