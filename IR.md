@@ -54,6 +54,7 @@ it did multiple passes to determine multiple uses of a variable
 and forwarded expressions that did not get used twice
 
 # Links
-- https://compilerteaching.org/paris2017/Paris1a.pdf
-- Intermediate representations in imperative compilers: A survey (2013) - https://dl.acm.org/doi/abs/10.1145/2480741.2480743 (http://kameken.clique.jp/Lectures/Lectures2013/Compiler2013/a26-stanier.pdf)
+- [Removing and restoring control flow with the Value State Dependence Graph](http://sro.sussex.ac.uk/id/eprint/7576/1/Stanier%2C_James.pdf) (Stanier 2011)
+- Intermediate representations in imperative compilers: A survey (Stanier 2013) - https://dl.acm.org/doi/abs/10.1145/2480741.2480743 (http://kameken.clique.jp/Lectures/Lectures2013/Compiler2013/a26-stanier.pdf)
   Looks at javac, Java HotSpot server VM, Jikes RVM, GCC, lcc (simple compiler), [tcc](https://web.stanford.edu/~engler/tickc.pdf), LLVM, Mono, Open64.
+- https://compilerteaching.org/paris2017/Paris1a.pdf
