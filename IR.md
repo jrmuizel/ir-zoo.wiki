@@ -58,3 +58,4 @@ and forwarded expressions that did not get used twice
 - Intermediate representations in imperative compilers: A survey (Stanier 2013) - https://dl.acm.org/doi/abs/10.1145/2480741.2480743 (http://kameken.clique.jp/Lectures/Lectures2013/Compiler2013/a26-stanier.pdf)
   Looks at javac, Java HotSpot server VM, Jikes RVM, GCC, lcc (simple compiler), [tcc](https://web.stanford.edu/~engler/tickc.pdf), LLVM, Mono, Open64.
 - https://compilerteaching.org/paris2017/Paris1a.pdf
+- [RVSDG: An Intermediate Representation for Optimizing Compilers](https://arxiv.org/pdf/1912.05036.pdf) (2019)
