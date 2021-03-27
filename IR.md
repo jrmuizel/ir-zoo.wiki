@@ -59,4 +59,6 @@ and forwarded expressions that did not get used twice
   Looks at javac, Java HotSpot server VM, Jikes RVM, GCC, lcc (simple compiler), [tcc](https://web.stanford.edu/~engler/tickc.pdf), LLVM, Mono, Open64.
 - https://compilerteaching.org/paris2017/Paris1a.pdf
 - [RVSDG: An Intermediate Representation for Optimizing Compilers](https://arxiv.org/pdf/1912.05036.pdf) (2019)
-  https://github.com/phate/jlm
+  https://github.com/phate/jlm (this seems to be the state-of-the-art for graph representations, seems relatively practical to transform into and transform out of. Prior VSDG proposals had challenges in this area) https://llvm.discourse.group/t/mlir-for-rvsdg/471/5
+
+Term rewriting -> e-graphs/equality saturation (apply all rules until timeout or fixed point and then extract the result)
